@@ -1,9 +1,6 @@
 # Hi, I’m Antonio Pavic
 
-I’m a full-stack software engineer based in Skopje, North Macedonia. At **Ludotech**, I work on [Quarzo Life](https://www.quarzo-life.com/), where I use **React** and **Rust** to help insurers process claims and collect premiums.
-
-At **Pabau**, I cut the runtime of a PostgreSQL reporting query from **60 seconds to 3 seconds** by adding indexes and simplifying joins across five million rows.
-
+I’m a full-stack software engineer based in Skopje, North Macedonia.
 [Portfolio](https://antoniopavic.dev/) · [LinkedIn](https://www.linkedin.com/in/antonio-pavic/) · [antoniopavic.dev@gmail.com](mailto:antoniopavic.dev@gmail.com)
 
 <h3 align="left">Languages and Tools:</h3>
