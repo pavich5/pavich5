@@ -8,7 +8,7 @@ Always learning, always shipping.
 
 - 🔭 I’m currently working on **<a href="https://www.quarzo-life.com/">Quarzo Life</a>**
 - 🌱 I’m currently learning **Rust and payment processors**
-- 👨‍💻 All of my projects: **antonio-pavic.vercel.app**
+- 👨‍💻 All of my projects: **[antoniopavic.dev](https://antoniopavic.dev/)**
 - 📫 Reach me at **antoniopavic.dev@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
