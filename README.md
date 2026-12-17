@@ -1,22 +1,10 @@
-<h1 align="center">Hi 👋, I'm Antonio Pavic</h1>
+# Hi, I’m Antonio Pavic
 
-<h3 align="center">
-I'm a software engineer who loves building clean, fast, and user-friendly apps.  
-I work across frontend, backend, and mobile — creating full products from idea to deployment.  
-Always learning, always shipping.
-</h3>
+I’m a full-stack software engineer based in Skopje, North Macedonia. At **Ludotech**, I work on [Quarzo Life](https://www.quarzo-life.com/), where I use **React** and **Rust** to help insurers process claims and collect premiums.
 
-- 🔭 I’m currently working on **<a href="https://www.quarzo-life.com/">Quarzo Life</a>**
-- 🌱 I’m currently learning **Rust and payment processors**
-- 👨‍💻 All of my projects: **[antoniopavic.dev](https://antoniopavic.dev/)**
-- 📫 Reach me at **antoniopavic.dev@gmail.com**
+At **Pabau**, I cut the runtime of a PostgreSQL reporting query from **60 seconds to 3 seconds** by adding indexes and simplifying joins across five million rows.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://linkedin.com/in/antonio-pavic" target="_blank" title="LinkedIn">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
-  </a>
-</p>
+[Portfolio](https://antoniopavic.dev/) · [LinkedIn](https://www.linkedin.com/in/antonio-pavic/) · [antoniopavic.dev@gmail.com](mailto:antoniopavic.dev@gmail.com)
 
 <h3 align="left">Languages and Tools:</h3>
 
